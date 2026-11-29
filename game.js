@@ -1,6 +1,6 @@
 'use strict';
 (()=>{
-const MOBILE=matchMedia('(pointer:coarse)').matches||Math.min(innerWidth,innerHeight)<700;
+const MOBILE=matchMedia('(pointer:coarse)').matches||Math.min(innerWidth,innerHeight)<700;document.body.classList.toggle('mobile',MOBILE);
 let cameraView=0;const viewNames=['Chase','Close Chase','Cinematic','Overhead'];function cycleCamera(){cameraView=(cameraView+1)%4;toast('Camera: '+viewNames[cameraView])}
 const $=id=>document.getElementById(id), keys={left:false,right:false,gas:false,brake:false};
 let analog=0,controlScheme='buttons';try{controlScheme=localStorage.getItem('highway-controls')==='joystick'?'joystick':'buttons'}catch(e){}function applyControls(){document.body.classList.toggle('joystick',controlScheme==='joystick')}applyControls();function controlsMenu(back){modal('Controls','<p>Choose your mobile steering. Accelerate and brake stay on the right.</p><p>Current: '+(controlScheme==='joystick'?'Virtual Joystick':'Buttons')+'</p>',button('buttons','Buttons')+button('joychoice','Virtual Joystick')+button('backcontrols','Back',true));for(const [id,value] of [['buttons','buttons'],['joychoice','joystick']])$(id).onclick=()=>{controlScheme=value;analog=0;try{localStorage.setItem('highway-controls',value)}catch(e){}applyControls();controlsMenu(back)};$('backcontrols').onclick=back}let best=0;try{best=+localStorage.getItem('highway-best')||0}catch(e){}
