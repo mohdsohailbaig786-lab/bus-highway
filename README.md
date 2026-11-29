@@ -6,11 +6,11 @@ An original low-poly Three.js countryside driving game. This repository is the h
 
 ## Version 1
 - One detailed two-floor bus, spinning/steering wheels, body lean, lights and a gently curving, hilly, procedurally recycled highway.
-- Reused roadside shelters, benches, signs, painted stopping bays and waiting passengers. Stop fully on the right shoulder near the blue marker for 2.5 seconds.
+- Reused roadside shelters, benches, signs, painted stopping bays and waiting passengers. Stop fully on the right shoulder near the neutral stopping marker for 2.5 seconds.
 - Local Drive: 6 km, stops every 400 m, $5 per passenger/km, $150 completion bonus. Long Drive: 24 km, stops every 800 m, $18 per passenger/km, $600 bonus. Drop passengers at their destination stops.
 - Ten levels with trip, earnings and passenger goals; best earnings and career progress stored locally on this browser. No account or cross-device sync.
 - Four camera views, pause/restart, task summary, optional simple engine sound (off by default).
-- Mobile uses fewer scenery objects/road segments, shorter fog distance and lower pixel-ratio cap. Desktop uses antialiasing, denser scenery and a longer view. No shadows in V1.
+- Mobile uses fewer scenery objects/road segments, shorter fog distance and lower pixel-ratio cap. Desktop uses antialiasing, denser scenery and a longer view. Soft desktop shadows are enabled by default; mobile defaults to shadows off. A title/pause Shadows switch is saved separately.
 - Installable PWA manifest and service worker precache, including the pinned Three.js library, for offline use after a successful online load.
 
 ## Controls
@@ -32,4 +32,7 @@ index.html: accessible UI; style.css: responsive layouts; game.js: tasks/physics
 - Active service worker and populated asset cache verified. A genuine disconnected-network reload and physical-device installation have not yet been verified.
 - Automated live screenshots are privacy-masked black in this browser, so final live visual review cannot be certified from those screenshots.
 
-V1 is not a photorealistic simulator. The 100-level expansion, new bus collection/research, AI buses, shadows and realism graphics are deliberately deferred. Do not begin the next version until V1 review and owner approval.
+V1 is not a photorealistic simulator. The 100-level expansion, new bus collection/research, AI buses and further graphics expansion are deliberately deferred. Do not begin the next version until V1 review and owner approval.
+
+## Version 1 realism visual revision
+Muted maroon painted-metal bus, dark reflective glazing, rubber tires and metallic hubs; proportional passengers and metal/glass shelters. Procedural asphalt grain and wear, dirt shoulders, guarded road sections, streetlights, milestones, muted fields/foliage and hazy mountains. Gradient sky, warm directional sunlight, hemisphere light, generated reflection environment and ACES filmic tone mapping. All geometry and texture detail is generated in code. Gameplay, ten levels, fares, tasks and existing save keys are unchanged. This is an understated browser simulator style, not photorealism. Final visual acceptance remains with the owner on his phone.
